@@ -226,3 +226,18 @@ _freeze/
 
 outputs/
 results/
+
+# Local files excluded from Git
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env.*
+!.env.example
+*.tmp
+*.bak
+*.bak-*
+~$*
+Thumbs.db
+/paper/figures/fig_*.pdf
+/paper/figures/fig_*.png
+/slides/long-form/figures/fig_*.png
